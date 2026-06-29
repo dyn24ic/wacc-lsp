@@ -1,0 +1,7 @@
+out/
+.bsp/
+
+.idea/libraries/
+*.iml
+
+.idea/
